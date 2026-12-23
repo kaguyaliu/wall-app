@@ -31,7 +31,7 @@ App 启动后会读取仓库里的 `version.json`，比较 `versionCode`：
 ## 发新版流程
 
 1. 修改 App 的 `versionCode`（必须递增）和 `versionName`，重新打包。
-2. 把新 APK 放到 `apk/` 目录。
+2. 把新 APK 以带版本号的文件名放到 `apk/` 目录，不要覆盖旧包（避免 CDN 继续返回旧文件）。
 3. 修改 `version.json`：
    - `versionCode`：新包的 versionCode；
    - `versionName`：新版本名；
