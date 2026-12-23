@@ -8,6 +8,7 @@
 
 - 安装包：`apk/wall-1.2.0.apk`
 - 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.0.apk>
+- 发布页：<https://gitee.com/kaguyaliu/wall-app/releases/tag/v1.2.0>
 - 版本清单：`version.json`
 
 ## 安装
