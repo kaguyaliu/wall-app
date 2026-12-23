@@ -1,0 +1,9 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2.0",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.0.apk",
+  "sha256": "5705f68b9faf07c27b5d7b9209d75534e3fa4e1deb0be6b997b6a87f9dc6be07",
+  "size": 153503,
+  "changelog": "1. 新增启动自动检查更新，发现新版可直接下载安装\n2. 下载过程显示进度，安装前校验 SHA-256\n3. 保留分享、主题同步、断网恢复、文件上传与下载等能力",
+  "force": false
+}
