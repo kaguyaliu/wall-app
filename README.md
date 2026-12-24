@@ -6,8 +6,8 @@
 
 最新版本：**1.2.1**
 
-- 安装包：`apk/wall-1.2.1.apk`
-- 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.1.apk>
+- 安装包：`apk/wall-1.2.1-final.apk`
+- 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.1-final.apk>
 - 发布页：<https://gitee.com/kaguyaliu/wall-app/releases/tag/v1.2.1>
 - 版本清单：`version.json`
 
