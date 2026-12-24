@@ -1,8 +1,8 @@
 {
   "versionCode": 4,
   "versionName": "1.2.1",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.1-final.apk",
-  "sha256": "f048af1458d8503d637e3beac155a0d447c113326243791d6306a8ef06f297e8",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.1-release.apk",
+  "sha256": "8eb287ddd205bbbacaa3b72840523453abd4f5096644680f499025225ef8165a",
   "size": 153503,
   "changelog": "1. QQ / 微信授权页留在 App 内完成登录回跳\n2. 文档页“打印”接入系统打印服务\n3. target=_blank / window.open 不再无反应\n4. 5xx 与维护页由站点自己展示，不再被原生错误页盖掉\n5. 分享卡等下载保留正确文件名，支持双指缩放与屏幕旋转\n6. 灯箱、主题面板等弹层打开时自动关闭下拉刷新",
   "force": false
