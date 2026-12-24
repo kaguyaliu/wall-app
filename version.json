@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "2.0.0",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.0-release.apk",
-  "sha256": "602e737b14fd517384dad2ece78793025c04de056fae6b41f6ca674438ed747c",
-  "size": 1286701,
-  "changelog": "1. 改用 Chrome Trusted Web Activity（TWA）打开站点，直接使用 Chrome 内核、磁盘缓存、Cookie 和图片解码\n2. 页面、底部导航、发帖 FAB、主题和动效全部由网站自己渲染\n3. 解决 WebView 大图空白和图片拦截导致的加载慢\n4. TWA 不可用时回退 Custom Tabs，再回退内置 WebView\n5. 上线 https://wall.lhuiye.cn/.well-known/assetlinks.json 后 TWA 才会全屏"
+  "versionCode": 10,
+  "versionName": "2.0.1",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.1-release.apk",
+  "sha256": "7c357fb874fd8004fadbc4d43886888d45dc4bda10b09fc50b9f461642988d8e",
+  "size": 1286774,
+  "changelog": "1. 改用 Chrome Trusted Web Activity（TWA）打开站点，直接使用 Chrome 内核、磁盘缓存、Cookie 和图片解码\n2. 页面、底部导航、发帖 FAB、主题和动效全部由网站自己渲染\n3. 解决 WebView 大图空白和图片拦截导致的加载慢\n4. TWA 不可用时回退 Custom Tabs，再回退内置 WebView\n5. 用应用上下文保持 Custom Tabs 会话，避免启动页退出后 TWA 会话中断\n6. 上线 https://wall.lhuiye.cn/.well-known/assetlinks.json 后 TWA 才会全屏"
 }
