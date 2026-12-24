@@ -58,6 +58,6 @@ App 启动后会读取仓库里的 `version.json`，比较 `versionCode`：
 
 ## 已知限制
 
-- TWA 全屏依赖线上 `https://wall.lhuiye.cn/.well-known/assetlinks.json` 返回 200。当前生产地址仍返回 404 时，App 会自动回退 Custom Tabs（会显示浏览器地址栏），不会白屏。
+- TWA 全屏依赖线上 `https://wall.lhuiye.cn/.well-known/assetlinks.json` 返回 200。2026-12-25 复查已返回 200，包名和签名指纹一致；若以后校验失效，App 会自动回退 Custom Tabs（会显示浏览器地址栏），不会白屏。
 - 2.0.2 的 TWA 路径还没有自动更新入口；2.0.2 用户需要手动安装一次 2.0.3，之后版本可自动更新。
 - `REQUEST_INSTALL_PACKAGES` 是自更新 APK 拉起系统安装器所必需；部分手机安全软件仍可能提示“可安装应用”，这是自更新机制本身的限制。
