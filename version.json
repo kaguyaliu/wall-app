@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "1.3.1",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.3.1-release.apk",
-  "sha256": "ef253e0dc9f1da11920f479ab7e2b7c415cf8f77b72701534bb2d9d5271d4e7b",
-  "size": 346476,
-  "changelog": "1. 回到站点原样：恢复网站自己的底部导航、发帖 FAB 和页面动效\n2. 移除原生底栏及隐藏站点导航的 CSS 覆盖\n3. 恢复点击高亮与页面滚动回弹\n4. 保留站点完整功能，仅保留必要的 WebView 壳能力\n5. 保留自动更新、上传下载、分享打印和 OAuth 回跳"
+  "versionCode": 8,
+  "versionName": "1.3.2",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.3.2-release.apk",
+  "sha256": "6aa35fbf0ec072a6f7b14462bd0404959651cac0e007abb89e5cc93bf0b4d952",
+  "size": 350572,
+  "changelog": "1. 修复帖子大图在部分机型上一直空白：WebView 请求层先降采样再解码，5000px/7MB 级原图也能显示\n2. 已解码图片主动补 is-loaded，首屏懒加载图片改为 eager，避免 opacity:0 不恢复\n3. 小图原样透传，失败自动回退 WebView 原生加载\n4. 保留站点原样界面、底部导航、发帖 FAB 和页面动效"
 }
