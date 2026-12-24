@@ -4,11 +4,11 @@
 
 ## 下载
 
-最新版本：**1.2.0**
+最新版本：**1.2.1**
 
-- 安装包：`apk/wall-1.2.0.apk`
-- 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.0.apk>
-- 发布页：<https://gitee.com/kaguyaliu/wall-app/releases/tag/v1.2.0>
+- 安装包：`apk/wall-1.2.1.apk`
+- 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.1.apk>
+- 发布页：<https://gitee.com/kaguyaliu/wall-app/releases/tag/v1.2.1>
 - 版本清单：`version.json`
 
 ## 安装
@@ -17,7 +17,7 @@
 2. 手机允许“安装未知来源应用”。
 3. 安装后打开，登录、发帖、上传、下载都在 App 内完成。
 
-已经安装 1.1.0 的可以直接覆盖安装，签名一致，不会丢登录状态。
+已经安装 1.1.0 / 1.2.0 的可以直接覆盖安装，签名一致，不会丢登录状态。
 
 ## 自动更新
 
@@ -41,7 +41,7 @@ App 启动后会读取仓库里的 `version.json`，比较 `versionCode`：
    - `size`：字节数；
    - `changelog`：更新说明；
    - `force`：是否强制更新。
-4. 提交并推送。已经安装 1.2.0 及以上的设备会自动收到更新。
+4. 提交并推送。已经安装 1.2.0 及以上的设备会自动收到 1.2.1 更新。
 
 ## 签名
 
