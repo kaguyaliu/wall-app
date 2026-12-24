@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "2.0.1",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.1-release.apk",
-  "sha256": "7c357fb874fd8004fadbc4d43886888d45dc4bda10b09fc50b9f461642988d8e",
-  "size": 1286774,
-  "changelog": "1. 改用 Chrome Trusted Web Activity（TWA）打开站点，直接使用 Chrome 内核、磁盘缓存、Cookie 和图片解码\n2. 页面、底部导航、发帖 FAB、主题和动效全部由网站自己渲染\n3. 解决 WebView 大图空白和图片拦截导致的加载慢\n4. TWA 不可用时回退 Custom Tabs，再回退内置 WebView\n5. 用应用上下文保持 Custom Tabs 会话，避免启动页退出后 TWA 会话中断\n6. 上线 https://wall.lhuiye.cn/.well-known/assetlinks.json 后 TWA 才会全屏"
+  "versionCode": 11,
+  "versionName": "2.0.2",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.2-release.apk",
+  "sha256": "c5be5cdb49c3881ff1e334292bc3d0c5dafd9b38289c90311546b8d5821a7a87",
+  "size": 1289140,
+  "changelog": "1. 启动时自动检测手机是否安装 Chrome\n2. 未安装时弹窗推荐安装，提供 Play 商店和国内官网地址；也可选择先用其他浏览器打开\n3. 从安装页返回后自动重新检测，安装成功直接继续 TWA\n4. Chrome 被禁用时提示去系统设置启用，并提供“已启用，重试”\n5. TWA 只绑定 Chrome 正式版，避免把默认浏览器误当成 TWA 宿主\n6. 原有 Chrome 内核、缓存、图片、登录和 Custom Tabs/WebView 回退保持不变"
 }
