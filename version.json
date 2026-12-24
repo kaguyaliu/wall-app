@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2.2",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.2-release.apk",
-  "sha256": "814f2b081adcbbb4abb9e5ba64cf19ee06a98831d267278a89bb52053095ce49",
-  "size": 338284,
-  "changelog": "1. 修复顶部状态栏到标题之间的大片空白\n2. 修复底栏选中项双层亮框\n3. 适配新版安全区与深色状态栏\n4. 更新应用图标"
+  "versionCode": 6,
+  "versionName": "1.3.0",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.3.0-release.apk",
+  "sha256": "cf0eaf37240226a35985ae526ef4c700334bd552a96de2e346d8f925dda71a14",
+  "size": 346476,
+  "changelog": "1. 手机端原生五槽底栏：首页、版块、发布、消息、我的\n2. 主页面显示原生底栏，详情/登录/注册/设置自动隐藏\n3. 底栏主题跟随站点、消息红点同步、底部渐隐遮罩\n4. 发布直达 /app/post，继续保留网站完整功能\n5. 启动页与 App Links 深链，补强 WebView 渲染性能"
 }

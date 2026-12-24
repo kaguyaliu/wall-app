@@ -4,12 +4,21 @@
 
 ## 下载
 
-最新版本：**1.2.1**
+最新版本：**1.3.0**
 
-- 安装包：`apk/wall-1.2.1-release.apk`
-- 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.2.1-release.apk>
-- 发布页：<https://gitee.com/kaguyaliu/wall-app/releases/tag/v1.2.1>
+- 安装包：`apk/wall-1.3.0-release.apk`
+- 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.3.0-release.apk>
+- 发布页：<https://gitee.com/kaguyaliu/wall-app/releases/tag/v1.3.0>
 - 版本清单：`version.json`
+
+## 1.3.0 更新内容
+
+- 手机端原生五槽底栏：首页、版块、发布、消息、我的
+- 主页面显示原生底栏；详情、登录、注册、设置等页面自动隐藏
+- 底栏主题跟随站点，消息红点同步，底部增加渐隐遮罩
+- 中间“发布”直达 `/app/post`，继续使用站点完整发帖能力
+- 启动页品牌化，支持 `wall.lhuiye.cn/app...` 深链
+- 补强 WebView 渲染性能与断网恢复
 
 ## 安装
 
@@ -17,7 +26,7 @@
 2. 手机允许“安装未知来源应用”。
 3. 安装后打开，登录、发帖、上传、下载都在 App 内完成。
 
-已经安装 1.1.0 / 1.2.0 的可以直接覆盖安装，签名一致，不会丢登录状态。
+已经安装 1.1.0 及以上的可以直接覆盖安装，签名一致，不会丢登录状态。
 
 ## 自动更新
 
@@ -41,7 +50,7 @@ App 启动后会读取仓库里的 `version.json`，比较 `versionCode`：
    - `size`：字节数；
    - `changelog`：更新说明；
    - `force`：是否强制更新。
-4. 提交并推送。已经安装 1.2.0 及以上的设备会自动收到 1.2.1 更新。
+4. 提交并推送。已经安装 1.2.0 及以上的设备会自动收到 1.3.0 更新。
 
 ## 签名
 
