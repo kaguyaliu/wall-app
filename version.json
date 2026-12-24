@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0.2",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.2-release.apk",
-  "sha256": "c5be5cdb49c3881ff1e334292bc3d0c5dafd9b38289c90311546b8d5821a7a87",
-  "size": 1289140,
-  "changelog": "1. 启动时自动检测手机是否安装 Chrome\n2. 未安装时弹窗推荐安装，提供 Play 商店和国内官网地址；也可选择先用其他浏览器打开\n3. 从安装页返回后自动重新检测，安装成功直接继续 TWA\n4. Chrome 被禁用时提示去系统设置启用，并提供“已启用，重试”\n5. TWA 只绑定 Chrome 正式版，避免把默认浏览器误当成 TWA 宿主\n6. 原有 Chrome 内核、缓存、图片、登录和 Custom Tabs/WebView 回退保持不变"
+  "versionCode": 12,
+  "versionName": "2.0.3",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.3-release.apk",
+  "sha256": "8a89dd12210de52185a7a598e26dd0685de847f1da1e6b02868c07bd4ad88cb4",
+  "size": 262700,
+  "changelog": "1. TWA 启动页先检查更新：2.5 秒超时，不卡进入网站\n2. 更新弹窗显示版本、更新内容和 APK 大小；下载失败可重试\n3. 下载完成校验 SHA-256 与文件大小后再交给系统安装器\n4. 支持 force / minVersionCode 强制更新与安装权限回跳\n5. 开启 R8 混淆和资源裁剪，移除未使用的震动、旧存储权限\n6. 启动图标换成网站同款薄荷绿对话气泡，含圆形、自适应和 Android 13 单色图标\n7. 保留 Chrome 检测、TWA/Custom Tabs/WebView 回退和站内完整功能"
 }

@@ -4,20 +4,22 @@
 
 ## 下载
 
-最新版本：**1.3.1**
+最新版本：**2.0.3**
 
-- 安装包：`apk/wall-1.3.1-release.apk`
-- 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-1.3.1-release.apk>
-- 发布页：<https://gitee.com/kaguyaliu/wall-app/releases/tag/v1.3.1>
+- 安装包：`apk/wall-2.0.3-release.apk`
+- 直链：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.3-release.apk>
+- 发布页：<https://gitee.com/kaguyaliu/wall-app/releases/tag/v2.0.3>
 - 版本清单：`version.json`
 
-## 1.3.1 更新内容
+## 2.0.3 更新内容
 
-- 回到站点原样：恢复网站自己的底部导航、发帖 FAB 和页面动效
-- 移除原生底栏及隐藏站点导航的 CSS 覆盖
-- 恢复点击高亮与页面滚动回弹
-- 保留站点完整功能，仅保留必要的 WebView 壳能力
-- 保留自动更新、上传下载、分享打印和 OAuth 回跳
+- TWA 启动页先检查更新：2.5 秒超时，不卡进入网站
+- 更新弹窗显示版本、更新内容和 APK 大小；下载失败可重试
+- 下载完成校验 SHA-256 与文件大小后再交给系统安装器
+- 支持 `force` / `minVersionCode` 强制更新与安装权限回跳
+- 开启 R8 混淆和资源裁剪，移除未使用的震动、旧存储权限
+- 启动图标换成网站同款薄荷绿对话气泡，含圆形、自适应和 Android 13 单色图标
+- 保留 Chrome 检测、TWA/Custom Tabs/WebView 回退和站内完整功能
 
 ## 安装
 
@@ -34,22 +36,15 @@ App 启动后会读取仓库里的 `version.json`，比较 `versionCode`：
 - 有新版本时弹窗显示版本号和更新内容；
 - 下载时显示进度；
 - 下载完成后校验 SHA-256，再交给系统安装器；
-- 6 小时内不重复检查，避免频繁打扰；
+- 同一进程只检查一次，跨启动有 60 秒节流；
 - 站点页面里的 `wallapp://check-update` 链接可以手动触发检查。
 
 ## 发新版流程
 
 1. 修改 App 的 `versionCode`（必须递增）和 `versionName`，重新打包。
-2. 把新 APK 以带版本号的文件名放到 `apk/` 目录，不要覆盖旧包（避免 CDN 继续返回旧文件）。
-3. 修改 `version.json`：
-   - `versionCode`：新包的 versionCode；
-   - `versionName`：新版本名；
-   - `apkUrl`：新 APK 的 raw 地址；
-   - `sha256`：新 APK 的 SHA-256；
-   - `size`：字节数；
-   - `changelog`：更新说明；
-   - `force`：是否强制更新。
-4. 提交并推送。已经安装 1.2.0 及以上的设备会自动收到 1.3.1 更新。
+2. 把新 APK 以带版本号的文件名放到 `apk/` 目录，不要覆盖旧包。
+3. 修改 `version.json` 的 `versionCode`、`versionName`、`apkUrl`、`sha256`、`size`、`changelog`、`force`。
+4. 提交并推送。
 
 ## 签名
 
@@ -60,3 +55,9 @@ App 启动后会读取仓库里的 `version.json`，比较 `versionCode`：
 ```text
 04:84:16:38:13:BA:E6:5A:95:EF:3F:43:9B:B4:AF:AD:C9:E3:10:F3:A9:17:90:D4:10:63:A2:94:4A:88:47:F2
 ```
+
+## 已知限制
+
+- TWA 全屏依赖线上 `https://wall.lhuiye.cn/.well-known/assetlinks.json` 返回 200。当前生产地址仍返回 404 时，App 会自动回退 Custom Tabs（会显示浏览器地址栏），不会白屏。
+- 2.0.2 的 TWA 路径还没有自动更新入口；2.0.2 用户需要手动安装一次 2.0.3，之后版本可自动更新。
+- `REQUEST_INSTALL_PACKAGES` 是自更新 APK 拉起系统安装器所必需；部分手机安全软件仍可能提示“可安装应用”，这是自更新机制本身的限制。
