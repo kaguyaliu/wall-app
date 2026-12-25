@@ -1,9 +1,9 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0.4",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.4-release.apk",
-  "sha256": "e204fecc54fcdfd0a1d5a1c55f748dae248c9cc0e9b00685d4b4f9e9d694eda3",
-  "size": 264152,
-  "changelog": "1. 新增浏览内核选择：系统 Chrome（TWA）和内置 WebView 可自行切换\n2. 没装 Chrome 也能用：检测不到时自动进入 WebView，不再强制安装\n3. Chrome 不可用时提供「去安装 / 已安装重试 / 改用 WebView」三个出口\n4. 长按桌面图标或站内「设置 → 界面」可随时切换内核\n5. 保留 2.0.3 的自动更新、SHA-256 校验、R8 混淆与网站同款图标",
+  "versionCode": 14,
+  "versionName": "2.0.5",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.5-release.apk",
+  "sha256": "2196a9f5cba4f262566ca7c360214f6c5dc46710a437fa58eff166fd445114e5",
+  "size": 265164,
+  "changelog": "1. 全站顶栏新增「切换内核」按钮，客户端内任意页面都能切\n2. Chrome（TWA）模式也能从设置页切换，不再只在 WebView 里显示\n3. 切换时携带当前页面地址，保存后回到刚才的位置，不再一律回首页\n4. 目标内核与当前一致时直接返回，不重启任务\n5. 选择页明确提示 Chrome 与 WebView 的 Cookie 独立，切换后可能需要重新登录\n6. 保留 2.0.4 的自动更新、SHA-256 校验和 WebView 兜底",
   "force": false
 }
