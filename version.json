@@ -1,8 +1,9 @@
 {
-  "versionCode": 12,
-  "versionName": "2.0.3",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.3-release.apk",
-  "sha256": "b81154a207bc89b9b3a9865b893a25dc1d79e458651925706d3be4c3d4f980c7",
-  "size": 259923,
-  "changelog": "1. TWA 启动页先检查更新：2.5 秒超时，不卡进入网站\n2. 更新弹窗显示版本、更新内容和 APK 大小；下载失败可重试\n3. 下载完成校验 SHA-256 与文件大小后再交给系统安装器\n4. 支持 force / minVersionCode 强制更新与安装权限回跳\n5. 开启 R8 混淆和资源裁剪，移除未使用的震动、旧存储权限\n6. 启动图标换成网站同款薄荷绿对话气泡，含圆形、自适应和 Android 13 单色图标\n7. 保留 Chrome 检测、TWA/Custom Tabs/WebView 回退和站内完整功能"
+  "versionCode": 13,
+  "versionName": "2.0.4",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.4-release.apk",
+  "sha256": "e204fecc54fcdfd0a1d5a1c55f748dae248c9cc0e9b00685d4b4f9e9d694eda3",
+  "size": 264152,
+  "changelog": "1. 新增浏览内核选择：系统 Chrome（TWA）和内置 WebView 可自行切换\n2. 没装 Chrome 也能用：检测不到时自动进入 WebView，不再强制安装\n3. Chrome 不可用时提供「去安装 / 已安装重试 / 改用 WebView」三个出口\n4. 长按桌面图标或站内「设置 → 界面」可随时切换内核\n5. 保留 2.0.3 的自动更新、SHA-256 校验、R8 混淆与网站同款图标",
+  "force": false
 }
