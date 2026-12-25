@@ -6,12 +6,11 @@
 
 最新版本：**2.0.4**（versionCode 13）
 
-- 网盘下载（推荐，手机点开即可转存/下载）：<https://pan.quark.cn/s/2a8409a26761>
-- 提取口令：`/~020a3dEkEZ~:/`
-- Gitee 直链（备用 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.4-release.apk>
+- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.4-release.apk>
+- 夸克网盘备用（需登录夸克）：<https://pan.quark.cn/s/2a8409a26761>，提取口令 `/~020a3dEkEZ~:/`
 - 版本清单：`version.json`
 
-> 网盘里的文件名为「wall-2.0.4 (1)」，内容与 Gitee 直链的 `wall-2.0.4-release.apk` 相同（SHA-256 一致）。
+> 网盘文件名为「wall-2.0.4 (1)」，版本同为 2.0.4。若网盘提示分享异常，请直接使用 Gitee 直链。
 
 ## 2.0.4 更新内容
 
@@ -23,7 +22,7 @@
 
 ## 安装
 
-1. 从上面的网盘链接下载 APK（或在手机浏览器打开 Gitee 直链）。
+1. 用手机浏览器打开 Gitee 直链下载 APK；网盘链接作为备用。
 2. 手机允许“安装未知来源应用”。
 3. 安装后打开，登录、发帖、上传、下载都在 App 内完成。
 
@@ -40,7 +39,7 @@
 - 同一进程只检查一次，跨启动有 60 秒节流；
 - 站点页面里的 `wallapp://check-update` 链接可以手动触发检查。
 
-网盘只作为**手动下载入口**；自动更新不会走网盘，也不会因为网盘链接失效而失效。
+网盘只作为**手动下载备用入口**；自动更新不会走网盘，也不会因为网盘链接失效而失效。
 
 ## 发新版流程
 
