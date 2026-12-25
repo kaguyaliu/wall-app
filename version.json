@@ -2,8 +2,8 @@
   "versionCode": 15,
   "versionName": "2.0.6",
   "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.6-release.apk",
-  "sha256": "9036ec1149d71114ac88ff6bfc7054343465d7242b4fb5c3be9d1f62149ac279",
-  "size": 266588,
+  "sha256": "36dec7b422cd04a8ff51ca34649b7b43ccd33ddbc6b64a99faa921ecad3c39bb",
+  "size": 267070,
   "changelog": "1. 全站顶栏新增「切换内核」按钮，客户端内任意页面都能切\n2. Chrome（TWA）模式也能从设置页切换，不再只在 WebView 里显示\n3. 切换时携带当前页面地址与明暗主题，保存后回到刚才的位置\n4. 内核选择页重做为深色 / 亮色液态玻璃，和站内主题统一\n5. 选择页明确提示 Chrome 与 WebView 的 Cookie 独立，切换后可能需要重新登录\n6. 保留 2.0.5 的自动更新、SHA-256 校验和 WebView 兜底",
   "force": false
 }
