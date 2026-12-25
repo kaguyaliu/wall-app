@@ -4,22 +4,23 @@
 
 ## 下载
 
-最新版本：**2.0.5**（versionCode 14）
+最新版本：**2.0.6**（versionCode 15）
 
-- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.5-release.apk>
+- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.6-release.apk>
 - 夸克网盘备用（需登录夸克）：<https://pan.quark.cn/s/2a8409a26761>，提取口令 `/~020a3dEkEZ~:/`
 - 版本清单：`version.json`
 
-> 网盘仍为 2.0.4 旧包；2.0.5 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+> 网盘仍为 2.0.4 旧包；2.0.6 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
 
-## 2.0.5 更新内容
+## 2.0.6 更新内容
 
 - 全站顶栏新增「切换内核」按钮：客户端内任意有顶栏的页面都能直接切换
 - Chrome（TWA）模式也能从「设置 → 界面 → 浏览内核」进入，不再只在 WebView 里显示
-- 切换时携带当前页面地址，保存后回到刚才的位置，不再一律回首页
+- 切换时携带当前页面地址与明暗主题，保存后回到刚才的位置，不再一律回首页
+- 内核选择页重做为深色 / 亮色液态玻璃，和站内主题统一；不再是白底原生页
 - 目标内核与当前一致时直接返回，不重启任务
 - 选择页明确提示 Chrome 与 WebView 的 Cookie 独立，切换后可能需要重新登录
-- 保留 2.0.4 的自动更新、下载进度、SHA-256 校验、R8 混淆和 WebView 兜底
+- 保留 2.0.5 的自动更新、下载进度、SHA-256 校验、R8 混淆和 WebView 兜底
 
 ## 安装
 
