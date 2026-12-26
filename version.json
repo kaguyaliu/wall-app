@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "2.0.6",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.6-release.apk",
-  "sha256": "36dec7b422cd04a8ff51ca34649b7b43ccd33ddbc6b64a99faa921ecad3c39bb",
-  "size": 267070,
-  "changelog": "1. 全站顶栏新增「切换内核」按钮，客户端内任意页面都能切\n2. Chrome（TWA）模式也能从设置页切换，不再只在 WebView 里显示\n3. 切换时携带当前页面地址与明暗主题，保存后回到刚才的位置\n4. 内核选择页重做为深色 / 亮色液态玻璃，和站内主题统一\n5. 选择页明确提示 Chrome 与 WebView 的 Cookie 独立，切换后可能需要重新登录\n6. 保留 2.0.5 的自动更新、SHA-256 校验和 WebView 兜底",
+  "versionCode": 16,
+  "versionName": "2.0.7",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.7-release.apk",
+  "sha256": "715cf4c687f34f0f931f2df54594b411de24295bcc8e9e1e534fdce8bd8a9619",
+  "size": 543612,
+  "changelog": "1. 内置 WebView 模式新增私信系统通知：页面在后台跑完轮询时，新私信会进通知栏\n2. 点通知直接打开消息页；通知不显示私信正文\n3. Android 13+ 首次进入会请求通知权限，拒绝后仍保留页内提醒\n4. Chrome（TWA）模式没有原生桥，继续使用页内提醒 + 可选邮件到达提醒\n5. 修复安卓壳里切页后通知点击回到首页的问题\n6. 保留 2.0.6 的内核切换、自动更新、SHA-256 校验和 WebView 兜底",
   "force": false
 }

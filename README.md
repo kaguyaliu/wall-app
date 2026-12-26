@@ -4,13 +4,22 @@
 
 ## 下载
 
-最新版本：**2.0.6**（versionCode 15）
+最新版本：**2.0.7**（versionCode 16）
 
-- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.6-release.apk>
+- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.7-release.apk>
 - 夸克网盘备用（需登录夸克）：<https://pan.quark.cn/s/2a8409a26761>，提取口令 `/~020a3dEkEZ~:/`
 - 版本清单：`version.json`
 
-> 网盘仍为 2.0.4 旧包；2.0.6 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+> 网盘仍为 2.0.4 旧包；2.0.7 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+
+## 2.0.7 更新内容
+
+- 内置 WebView 模式新增私信系统通知：页面在后台跑完轮询时，新私信会进通知栏
+- 点通知直接打开消息页；通知不显示私信正文
+- Android 13+ 首次进入会请求通知权限，拒绝后仍保留页内提醒
+- Chrome（TWA）模式没有原生桥，继续使用页内提醒 + 可选邮件到达提醒
+- 修复安卓壳里通知点击后仍回首页的问题
+- 保留 2.0.6 的内核切换、自动更新、SHA-256 校验和 WebView 兜底
 
 ## 2.0.6 更新内容
 
