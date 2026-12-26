@@ -2,8 +2,8 @@
   "versionCode": 18,
   "versionName": "2.0.9",
   "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.9-release.apk",
-  "sha256": "7f11c6fc6d9fd99a29f0db7473fd3ac28451159114215a865dc2a8e994ee0536",
+  "sha256": "0559bf453f2afd2edcfcad5923c3825204267d2a0ae0117655706804b51b3778",
   "size": 547708,
-  "changelog": "1. 修复启动页长期显示「v2.0.4」的问题，启动页版本和图片请求 UA 改为读取安装包真实版本\n2. 长按桌面「万能墙」图标新增「看宣传片」「头衔图鉴」快捷入口，和「浏览内核」并列\n3. 保留 2.0.8 的逐项通知开关、声音/震动/免打扰与 WebView 动态系统通知\n4. 保留 WebView / Chrome 双内核切换、自动更新和 SHA-256 校验",
+  "changelog": "1. 修复启动页长期显示「v2.0.4」的问题，启动页版本和图片请求 UA 改为读取安装包真实版本\n2. 长按桌面「万能墙」图标新增「发帖」「消息」快捷入口，和「浏览内核」并列\n3. 保留 2.0.8 的逐项通知开关、声音/震动/免打扰与 WebView 动态系统通知\n4. 保留 WebView / Chrome 双内核切换、自动更新和 SHA-256 校验",
   "force": false
 }
