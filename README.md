@@ -4,13 +4,27 @@
 
 ## 下载
 
-最新版本：**2.0.9**（versionCode 18）
+最新版本：**2.0.11**（versionCode 20）
 
-- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.9-release.apk>
+- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.11-release.apk>
 - 夸克网盘备用（需登录夸克）：<https://pan.quark.cn/s/2a8409a26761>，提取口令 `/~020a3dEkEZ~:/`
 - 版本清单：`version.json`
 
 > 网盘仍为 2.0.4 旧包；2.0.9 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+
+## 2.0.11 更新内容
+
+- 启动 App 或打开「浏览内核」页时，用 `ShortcutManager.setDynamicShortcuts()` 动态注册「发帖 / 消息 / 浏览内核」
+- 动态项与 `shortcuts.xml` 静态项使用相同 id，不会重复展示，但能主动触发启动器刷新
+- 修复 ColorOS 等 ROM 覆盖安装 2.0.10 后仍沿用旧缓存、长按只有系统菜单的问题
+- 装完先打开一次 App；若仍不显示，重启手机或卸载旧版重装，并确认桌面模式为标准模式
+- 保留 2.0.10 的静态快捷方式声明与 2.0.9 的版本显示修复、双内核切换、自动更新和 SHA-256 校验
+
+## 2.0.10 更新内容
+
+- 把 `android.app.shortcuts` 元数据从 `<application>` 移到带 `MAIN/LAUNCHER` 的 `TwaActivity`
+- 修复部分 ROM 读不到静态快捷方式、长按只显示「应用详情 / 分享 / 卸载」的问题
+- 保留 2.0.9 的版本显示修复、双内核切换、自动更新和 SHA-256 校验
 
 ## 2.0.9 更新内容
 

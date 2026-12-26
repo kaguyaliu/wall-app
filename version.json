@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "2.0.10",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.10-release.apk",
-  "sha256": "501a8b5b2d07eaeb486918e0eb62ba1f30356bc78e06e60e72f02f6cbffeb5d1",
+  "versionCode": 20,
+  "versionName": "2.0.11",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.11-release.apk",
+  "sha256": "ad4ca0a394b0461e5fe8ea6d8506f881f40d6841a84bf9a788aaaaa20fbd135c",
   "size": 547708,
-  "changelog": "1. 修复 ColorOS 等部分 ROM 长按桌面图标不显示「发帖 / 消息 / 浏览内核」快捷方式的问题\n2. 静态快捷方式元数据改挂到 LAUNCHER Activity，符合 Android 官方要求\n3. 保留 2.0.9 的版本显示修复、双内核切换、自动更新与 SHA-256 校验",
+  "changelog": "1. 启动时用 ShortcutManager 动态注册「发帖 / 消息 / 浏览内核」快捷方式，主动刷新启动器缓存\n2. 修复 ColorOS 等 ROM 覆盖安装 2.0.10 后长按桌面图标仍只有系统菜单的问题\n3. 保留 2.0.10 的静态快捷方式声明和 2.0.9 的版本显示修复、双内核切换、自动更新与 SHA-256 校验",
   "force": false
 }
