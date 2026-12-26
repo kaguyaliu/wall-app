@@ -1,9 +1,9 @@
 {
-  "versionCode": 17,
-  "versionName": "2.0.8",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.8-release.apk",
-  "sha256": "48c1d2b2c43a473457cea87cd97ebebf551caa3bdf0bb50b4596ccac3fa65271",
-  "size": 543612,
-  "changelog": "1. 新增「通知与提醒」页：私信、评论回复、点赞、新关注、本校新帖、关注动态、公告、举报结果逐项开关\n2. 声音、震动、免打扰时段可单独设置，设置只保存在本机\n3. WebView 模式后台轮询到新动态会按偏好发系统通知，点通知直达对应页面\n4. 通知不显示私信正文；Android 13+ 首次进入请求通知权限\n5. Chrome（TWA）模式受浏览器限制，继续使用页内提醒\n6. 保留 2.0.7 的内核切换、自动更新、SHA-256 校验和 WebView 兜底",
+  "versionCode": 18,
+  "versionName": "2.0.9",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.9-release.apk",
+  "sha256": "7f11c6fc6d9fd99a29f0db7473fd3ac28451159114215a865dc2a8e994ee0536",
+  "size": 547708,
+  "changelog": "1. 修复启动页长期显示「v2.0.4」的问题，启动页版本和图片请求 UA 改为读取安装包真实版本\n2. 长按桌面「万能墙」图标新增「看宣传片」「头衔图鉴」快捷入口，和「浏览内核」并列\n3. 保留 2.0.8 的逐项通知开关、声音/震动/免打扰与 WebView 动态系统通知\n4. 保留 WebView / Chrome 双内核切换、自动更新和 SHA-256 校验",
   "force": false
 }

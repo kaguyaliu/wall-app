@@ -4,13 +4,20 @@
 
 ## 下载
 
-最新版本：**2.0.8**（versionCode 17）
+最新版本：**2.0.9**（versionCode 18）
 
-- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.8-release.apk>
+- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.9-release.apk>
 - 夸克网盘备用（需登录夸克）：<https://pan.quark.cn/s/2a8409a26761>，提取口令 `/~020a3dEkEZ~:/`
 - 版本清单：`version.json`
 
-> 网盘仍为 2.0.4 旧包；2.0.8 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+> 网盘仍为 2.0.4 旧包；2.0.9 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+
+## 2.0.9 更新内容
+
+- 修复启动页长期显示「v2.0.4」、图片请求 UA 仍写 2.0.4 的问题；版本改为读取安装包
+- 长按桌面「万能墙」图标新增「看宣传片」「头衔图鉴」快捷入口
+- 保留 2.0.8 的逐项通知开关、声音 / 震动 / 免打扰与 WebView 动态系统通知
+- 保留 WebView / Chrome 双内核切换、自动更新和 SHA-256 校验
 
 ## 2.0.8 更新内容
 
