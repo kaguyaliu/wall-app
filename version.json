@@ -1,9 +1,9 @@
 {
-  "versionCode": 16,
-  "versionName": "2.0.7",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.7-release.apk",
-  "sha256": "715cf4c687f34f0f931f2df54594b411de24295bcc8e9e1e534fdce8bd8a9619",
+  "versionCode": 17,
+  "versionName": "2.0.8",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.8-release.apk",
+  "sha256": "48c1d2b2c43a473457cea87cd97ebebf551caa3bdf0bb50b4596ccac3fa65271",
   "size": 543612,
-  "changelog": "1. 内置 WebView 模式新增私信系统通知：页面在后台跑完轮询时，新私信会进通知栏\n2. 点通知直接打开消息页；通知不显示私信正文\n3. Android 13+ 首次进入会请求通知权限，拒绝后仍保留页内提醒\n4. Chrome（TWA）模式没有原生桥，继续使用页内提醒 + 可选邮件到达提醒\n5. 修复安卓壳里切页后通知点击回到首页的问题\n6. 保留 2.0.6 的内核切换、自动更新、SHA-256 校验和 WebView 兜底",
+  "changelog": "1. 新增「通知与提醒」页：私信、评论回复、点赞、新关注、本校新帖、关注动态、公告、举报结果逐项开关\n2. 声音、震动、免打扰时段可单独设置，设置只保存在本机\n3. WebView 模式后台轮询到新动态会按偏好发系统通知，点通知直达对应页面\n4. 通知不显示私信正文；Android 13+ 首次进入请求通知权限\n5. Chrome（TWA）模式受浏览器限制，继续使用页内提醒\n6. 保留 2.0.7 的内核切换、自动更新、SHA-256 校验和 WebView 兜底",
   "force": false
 }
