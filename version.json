@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "2.0.12",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.12-release.apk",
-  "sha256": "e11f748a6f438cdf993691de3ff3ee79c616e1a3e62a4dda026b12493a39a053",
+  "versionCode": 22,
+  "versionName": "2.0.13",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.13-release.apk",
+  "sha256": "cadfed531667cc8303deebe379b46204dec771b076be6ef1874fdcc24a36ed68",
   "size": 547708,
-  "changelog": "1. 长按桌面图标新增「商城」「活动」，现在共 5 个快捷入口：发帖、消息、商城、活动、浏览内核\n2. 静态 shortcuts.xml 与启动时动态注册同步扩展，覆盖 ColorOS 等 ROM 的启动器缓存\n3. WebView 模式新增真实内存读取：设备自检显示系统总内存/可用内存/机型，不再只显示浏览器 8GB 档位\n4. 设备自检新增结论卡，一眼看清通过/注意项\n5. 保留双内核切换、自动更新、SHA-256 校验与逐项通知设置",
+  "changelog": "1. 修复 WebView 内核下不刷新桌面长按快捷方式的问题，5 个入口在两种内核下都会同步\n2. 长按快捷方式保持：发帖、消息、商城、活动、浏览内核\n3. 静态 shortcuts.xml 与启动动态注册双通道，覆盖 ColorOS 等 ROM 的启动器缓存\n4. 设备自检继续读取真实内存、可用内存、机型与核心数\n5. 保留双内核切换、自动更新、SHA-256 校验与逐项通知设置",
   "force": false
 }
