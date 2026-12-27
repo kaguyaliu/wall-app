@@ -4,13 +4,21 @@
 
 ## 下载
 
-最新版本：**2.0.11**（versionCode 20）
+最新版本：**2.0.12**（versionCode 21）
 
-- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.11-release.apk>
+- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.12-release.apk>
 - 夸克网盘备用（需登录夸克）：<https://pan.quark.cn/s/2a8409a26761>，提取口令 `/~020a3dEkEZ~:/`
 - 版本清单：`version.json`
 
-> 网盘仍为 2.0.4 旧包；2.0.9 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+> 网盘仍为 2.0.4 旧包；2.0.12 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+
+## 2.0.12 更新内容
+
+- 长按桌面图标新增「商城」「活动」，现在共 5 个快捷入口：发帖、消息、商城、活动、浏览内核
+- `shortcuts.xml` 静态声明与启动时 `ShortcutManager` 动态注册同步扩展，继续对抗 ColorOS 等 ROM 的启动器缓存
+- WebView 模式新增真实内存读取：设备自检显示系统总内存、可用内存与机型，不再只显示浏览器隐私接口的 8GB 档位
+- 设备自检新增结论卡，直接显示「全部通过」或「N 项需要注意」，并保留可复制的完整检测结果
+- 保留双内核切换、自动更新、SHA-256 校验和逐项通知设置
 
 ## 2.0.11 更新内容
 

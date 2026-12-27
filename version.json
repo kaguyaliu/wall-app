@@ -1,9 +1,9 @@
 {
-  "versionCode": 20,
-  "versionName": "2.0.11",
-  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.11-release.apk",
-  "sha256": "ad4ca0a394b0461e5fe8ea6d8506f881f40d6841a84bf9a788aaaaa20fbd135c",
+  "versionCode": 21,
+  "versionName": "2.0.12",
+  "apkUrl": "https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.12-release.apk",
+  "sha256": "e11f748a6f438cdf993691de3ff3ee79c616e1a3e62a4dda026b12493a39a053",
   "size": 547708,
-  "changelog": "1. 启动时用 ShortcutManager 动态注册「发帖 / 消息 / 浏览内核」快捷方式，主动刷新启动器缓存\n2. 修复 ColorOS 等 ROM 覆盖安装 2.0.10 后长按桌面图标仍只有系统菜单的问题\n3. 保留 2.0.10 的静态快捷方式声明和 2.0.9 的版本显示修复、双内核切换、自动更新与 SHA-256 校验",
+  "changelog": "1. 长按桌面图标新增「商城」「活动」，现在共 5 个快捷入口：发帖、消息、商城、活动、浏览内核\n2. 静态 shortcuts.xml 与启动时动态注册同步扩展，覆盖 ColorOS 等 ROM 的启动器缓存\n3. WebView 模式新增真实内存读取：设备自检显示系统总内存/可用内存/机型，不再只显示浏览器 8GB 档位\n4. 设备自检新增结论卡，一眼看清通过/注意项\n5. 保留双内核切换、自动更新、SHA-256 校验与逐项通知设置",
   "force": false
 }
