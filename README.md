@@ -4,13 +4,20 @@
 
 ## 下载
 
-最新版本：**2.0.12**（versionCode 21）
+最新版本：**2.0.13**（versionCode 22）
 
-- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.12-release.apk>
+- Gitee 直链（推荐 / 自动更新源）：<https://gitee.com/kaguyaliu/wall-app/raw/master/apk/wall-2.0.13-release.apk>
 - 夸克网盘备用（需登录夸克）：<https://pan.quark.cn/s/2a8409a26761>，提取口令 `/~020a3dEkEZ~:/`
 - 版本清单：`version.json`
 
-> 网盘仍为 2.0.4 旧包；2.0.12 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+> 网盘仍为 2.0.4 旧包；2.0.13 请优先用 Gitee 直链。若网盘提示分享异常，请直接使用 Gitee 直链。
+
+## 2.0.13 更新内容
+- 修复 WebView 内核启动时不刷新动态快捷方式的问题：现在 MainActivity 与 TwaActivity 都会同步，ColorOS 等 ROM 不再只显示系统菜单。
+- 长按快捷方式保持 5 个：发帖、消息、商城、活动、浏览内核。
+- 静态 shortcuts.xml + 启动动态注册双通道，覆盖安装后也会刷新。
+- 设备自检继续读取系统真实总内存、可用内存、机型与核心数。
+- 保留双内核切换、自动更新、SHA-256 校验与逐项通知设置。
 
 ## 2.0.12 更新内容
 
